@@ -20,9 +20,9 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v3
       - name: Run tests
-        run: ./gradlew testDebugUnitTest
+        run: ./gradlew test${{ matrix.flavor }}DebugUnitTest
       - name: Lint
-        run: ./gradlew lintDebug
+        run: ./gradlew lint${{ matrix.flavor }}Debug
       - name: Build debug APK
         run: ./gradlew assemble${{ matrix.flavor }}Debug
       - name: Upload APK
