@@ -39,7 +39,7 @@ import androidx.compose.ui.unit.dp
 import com.swbasmx.mogmomodular.core.ui.EmptyState
 import com.swbasmx.mogmomodular.model.Account
 import com.swbasmx.mogmomodular.ui.viewmodel.HomeViewModel
-import com.swbasmx.mogmomodular.util.Money
+import com.swbasmx.mogmomodular.core.money.Money
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
